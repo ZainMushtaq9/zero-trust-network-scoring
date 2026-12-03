@@ -1,0 +1,11 @@
+attack_cat,flows
+Normal,8988
+Generic,4584
+Exploits,2704
+Fuzzers,1473
+DoS,993
+Reconnaissance,849
+Analysis,164
+Backdoor,142
+Shellcode,92
+Worms,11

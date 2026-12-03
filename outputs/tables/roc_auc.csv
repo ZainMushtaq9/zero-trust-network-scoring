@@ -1,0 +1,3 @@
+model,roc_auc
+RandomForest,0.9956
+XGBoost,0.9966

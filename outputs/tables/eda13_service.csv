@@ -1,0 +1,14 @@
+service,flows
+-,11452
+dns,5213
+http,1984
+smtp,422
+ftp,393
+ftp-data,373
+pop3,97
+ssh,40
+ssl,9
+snmp,8
+irc,3
+radius,3
+dhcp,3
